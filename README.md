@@ -1,4 +1,4 @@
-# Can My PC Run It
+# GameCard AI
 
 Pick your GPU, CPU, RAM and resolution → see every game as **Runs great / Runs well / Playable / Won't run well**,
 with per-component headroom bars, the bottleneck, and an upgrade hint. "Detect my PC" pre-fills the GPU from your browser.
