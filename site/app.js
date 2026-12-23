@@ -231,10 +231,8 @@ function render() {
   grid.replaceChildren(...list.map(card));
   empty.hidden = list.length > 0;
 }
-
 function onInput() { readInputs(); save(); compute(); render(); }
 function update() { onInput(); }
-
 function bind() {
   for (const id of ['gpu', 'cpu', 'ram', 'res']) $(id).addEventListener('input', onInput);
   $('detect').addEventListener('click', detect);
@@ -242,5 +240,4 @@ function bind() {
   $('genre').addEventListener('change', e => { state.genre = e.target.value; render(); });
   $('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
 }
-
 init();

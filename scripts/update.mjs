@@ -151,7 +151,10 @@ export async function run({ fetchJSON = getJSON, now = new Date() } = {}) {
     newGames: [...newGameNames, ...prevNew].filter((v, i, a) => a.indexOf(v) === i).slice(0, 20),
     newComponents: [...newComponents, ...(meta.newComponents || [])].filter((v, i, a) => a.indexOf(v) === i).slice(0, 20),
   };
-  await Promise.all([write('games.json', games), write('components.extra.json', extra), write('unmatched.json', unmatched), write('meta.json', meta)]);
+  await Promise.all([
+    write('games.json', games), write('gpus.json', gpus), write('cpus.json', cpus),
+    write('components.extra.json', extra), write('unmatched.json', unmatched), write('meta.json', meta),
+  ]);
   console.log(`games: ${games.length} (+${newGameNames.length}), components added: ${newComponents.length}, unmatched specs: ${Object.keys(unmatched).length}`);
   return { games, meta, unmatched };
 }

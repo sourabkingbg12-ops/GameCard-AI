@@ -10,7 +10,7 @@ const read = async name => JSON.parse(await readFile(path.join(root, `${name}.js
 const raw = process.env.FIREBASE_SERVICE_ACCOUNT_FILE
   ? await readFile(process.env.FIREBASE_SERVICE_ACCOUNT_FILE, 'utf8')
   : process.env.FIREBASE_SERVICE_ACCOUNT;
-if (!raw) throw new Error('Set FIREBASE_SERVICE_ACCOUNT or FIREBASE_SERVICE_ACCOUNT_FILE before publishing the catalog.');
+if (!raw) throw new Error('Missing Firebase credentials. Set FIREBASE_SERVICE_ACCOUNT_GAMECARD_F0DC9 in GitHub Actions, or FIREBASE_SERVICE_ACCOUNT_FILE for local publishing.');
 
 const app = getApps()[0] || initializeApp({ credential: cert(JSON.parse(raw)) });
 const db = getFirestore(app);
