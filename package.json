@@ -8,6 +8,7 @@
     "preview": "vite preview",
     "server": "node --env-file-if-exists=.env server/index.js",
     "sync": "node scripts/update.mjs",
+    "publish:firestore": "node scripts/publish-firestore.mjs",
     "seed:firestore": "node --env-file-if-exists=.env scripts/seed-firestore.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test test/*.test.mjs",

@@ -1,5 +1,5 @@
 const API = 'https://www.pcgamingwiki.com/w/api.php';
-const UA = 'GameCardAI/1.0 (daily Steam system-requirements catalog updater)';
+const UA = 'GameCardAI/1.0 (weekly non-commercial game-requirements catalog updater)';
 
 async function request(params) {
   const url = new URL(API);
@@ -68,5 +68,9 @@ export async function getPCGamingWikiRequirements(name, pause = ms => new Promis
   if (fields.OSfamily && !/windows/i.test(fields.OSfamily)) return null;
   const minimum = requirements(fields, 'min');
   if (!minimum) return null;
-  return { minimum, recommended: requirements(fields, 'rec') };
+  return {
+    minimum,
+    recommended: requirements(fields, 'rec'),
+    sourceUrl: `https://www.pcgamingwiki.com/wiki/${encodeURIComponent(String(page).replace(/ /g, '_'))}`,
+  };
 }

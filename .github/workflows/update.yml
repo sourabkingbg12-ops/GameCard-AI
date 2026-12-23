@@ -1,12 +1,12 @@
-name: Refresh game catalog and deploy Firebase Hosting
+name: Refresh game and hardware catalogs weekly
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['src/**', 'scripts/**', 'firebase.json', 'package.json', 'package-lock.json']
+    paths: ['src/**', 'scripts/**', '.github/workflows/**', 'firebase.json', 'package.json', 'package-lock.json']
 
 permissions:
   contents: write
@@ -26,12 +26,20 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Refresh Steam games and requirements
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh games and hardware from their sources
         run: node scripts/update.mjs
         env:
           MAX_NEW_GAMES: 100
           MAX_REFRESH: 15
           COMPONENT_FEED_URL: ${{ vars.COMPONENT_FEED_URL }}
+
+      - name: Publish current catalogs to Firestore
+        run: node scripts/publish-firestore.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_GAMECARD_F0DC9 }}
 
       - name: Commit catalog changes
         run: |
@@ -43,8 +51,15 @@ jobs:
 
       - name: Build the Firebase frontend
         run: |
-          npm ci
           npm run build
+
+      - name: Deploy Firestore security rules
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_GAMECARD_F0DC9 }}
+        run: |
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/firebase-service-account.json"
+          npm install --global firebase-tools
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/firebase-service-account.json" firebase deploy --only firestore:rules --project gamecard-f0dc9 --non-interactive
 
       - name: Deploy to Firebase Hosting
         uses: FirebaseExtended/action-hosting-deploy@v0

@@ -1,16 +1,17 @@
 #!/usr/bin/env node
-// Daily data refresh. Run by .github/workflows/update.yml, or manually: `node scripts/update.mjs`
+// Weekly data refresh. Run by .github/workflows/update.yml, or manually: `node scripts/update.mjs`
 //
-// 1. Components: merges the optional COMPONENT_FEED_URL feed ({gpus:[],cpus:[]}) into site/data/components.extra.json.
-// 2. Games: discovers new + top-selling Steam releases, parses their published requirements, and
-//    maps them onto our component database. Anything it can't map is logged to site/data/unmatched.json.
+// 1. GPUs and CPUs: refresh specifications from TechPowerUp's free non-commercial API.
+// 2. Games: discovers Steam releases and merges Steam requirements with PCGamingWiki requirements.
+//    Anything it can't map is logged to site/data/unmatched.json.
 //
 // Env: MAX_NEW_GAMES (default 40), MAX_REFRESH (default 15), STEAM_DELAY_MS (default 1600), COMPONENT_FEED_URL
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { buildGame, idsFromSearchHtml } from './lib/steam.mjs';
+import { buildGame, idsFromSearchHtml, parseRequirements } from './lib/steam.mjs';
 import { getPCGamingWikiRequirements } from './lib/pcgamingwiki.mjs';
+import { mergeTechPowerUp, refreshTechPowerUp } from './lib/techpowerup.mjs';
 
 const DATA = process.env.DATA_DIR || path.join(path.dirname(fileURLToPath(import.meta.url)), '../site/data');
 const read = async (f, d) => { try { return JSON.parse(await readFile(path.join(DATA, f), 'utf8')); } catch { return d; } };
@@ -40,6 +41,12 @@ export async function run({ fetchJSON = getJSON, now = new Date() } = {}) {
   const newComponents = [], newGameNames = [], unmatched = {};
 
   /* ---- 1. components ---- */
+  const tpRows = await refreshTechPowerUp();
+  const tp = mergeTechPowerUp(gpus, cpus, tpRows, now);
+  gpus = tp.gpus.items;
+  cpus = tp.cpus.items;
+  newComponents.push(...tp.gpus.added, ...tp.cpus.added);
+
   if (process.env.COMPONENT_FEED_URL) {
     try {
       const feed = await fetchJSON(process.env.COMPONENT_FEED_URL);
@@ -80,7 +87,9 @@ export async function run({ fetchJSON = getJSON, now = new Date() } = {}) {
 
   const byApp = new Map(games.map(g => [String(g.appid), g]));
   const fresh = [...ids].filter(i => !byApp.has(i)).slice(0, MAX_NEW);
-  const upgrade = games.filter(g => g.source === 'seed').slice(0, MAX_REFRESH).map(g => String(g.appid));
+  const staleBefore = now.getTime() - 90 * 864e5;
+  const upgrade = games.filter(g => !g.lastVerifiedAt || Date.parse(g.lastVerifiedAt) < staleBefore)
+    .slice(0, MAX_REFRESH).map(g => String(g.appid));
 
   for (const id of [...fresh, ...upgrade]) {
     try {
@@ -88,22 +97,45 @@ export async function run({ fetchJSON = getJSON, now = new Date() } = {}) {
       const entry = j?.[id];
       if (entry?.success) {
         let data = entry.data;
-        let source = 'steam';
-        if (!data.pc_requirements || !data.pc_requirements.minimum) {
-          try {
-            const wikiRequirements = await getPCGamingWikiRequirements(data.name, sleep);
-            if (wikiRequirements) {
-              data = { ...data, pc_requirements: wikiRequirements };
-              source = 'pcgamingwiki';
-            }
-          } catch (e) { console.warn(`PCGamingWiki requirements ${id} failed:`, e.message); }
+        let wikiRequirements = null;
+        try {
+          wikiRequirements = await getPCGamingWikiRequirements(data.name, sleep);
+        } catch (e) { console.warn(`PCGamingWiki requirements ${id} failed:`, e.message); }
+        const mergeLevel = (primary, secondary) => {
+          const steam = parseRequirements(primary), wiki = parseRequirements(secondary);
+          const fields = [
+            ['Graphics', steam.gfx || wiki.gfx], ['Processor', steam.cpu || wiki.cpu],
+            ['Memory', steam.ram != null ? `${steam.ram} GB` : wiki.ram != null ? `${wiki.ram} GB` : ''],
+            ['VRAM', steam.vram != null ? `${steam.vram} GB` : wiki.vram != null ? `${wiki.vram} GB` : ''],
+            ['Storage', steam.storage != null ? `${steam.storage} GB` : wiki.storage != null ? `${wiki.storage} GB` : ''],
+          ];
+          return fields.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join('\n');
+        };
+        const steamReq = data.pc_requirements || {};
+        if (steamReq.minimum || wikiRequirements?.minimum) {
+          data = {
+            ...data,
+            pc_requirements: {
+              minimum: mergeLevel(steamReq.minimum, wikiRequirements?.minimum),
+              recommended: mergeLevel(steamReq.recommended, wikiRequirements?.recommended),
+            },
+          };
         }
-        const { game, unmatched: um } = buildGame(data, ctx, now, source);
+        const { game, unmatched: um } = buildGame(data, ctx, now, 'steam');
         if (um?.length) unmatched[`${id} ${data.name}`] = um;
         if (game) {
           const prev = byApp.get(id);
           if (prev?.req?.ultra) game.req.ultra = prev.req.ultra;
-          byApp.set(id, { ...prev, ...game });
+          byApp.set(id, {
+            ...prev, ...game,
+            sources: [...new Set(['Steam', ...(wikiRequirements ? ['PCGamingWiki'] : [])])],
+            requirementSources: [...new Set([...(steamReq.minimum ? ['Steam'] : []), ...(wikiRequirements?.minimum ? ['PCGamingWiki'] : [])])],
+            sourceUrls: [...new Set([
+              ...(data.steam_appid ? [`https://store.steampowered.com/app/${data.steam_appid}/`] : []),
+              ...(wikiRequirements?.sourceUrl ? [wikiRequirements.sourceUrl] : []),
+            ])],
+            lastVerifiedAt: now.toISOString(),
+          });
           if (!prev) newGameNames.push(game.name);
         }
       }
@@ -115,6 +147,7 @@ export async function run({ fetchJSON = getJSON, now = new Date() } = {}) {
   const prevNew = (meta.newGames || []).filter(Boolean);
   meta = {
     updatedAt: now.toISOString(), games: games.length, gpus: allG.length, cpus: allC.length,
+    sources: ['Steam', 'PCGamingWiki', 'TechPowerUp'],
     newGames: [...newGameNames, ...prevNew].filter((v, i, a) => a.indexOf(v) === i).slice(0, 20),
     newComponents: [...newComponents, ...(meta.newComponents || [])].filter((v, i, a) => a.indexOf(v) === i).slice(0, 20),
   };
