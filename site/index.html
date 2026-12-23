@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can My PC Run It</title>
+<meta name="description" content="Pick your PC parts and instantly see which games run great, run well, or won't run. Database refreshes itself daily with new games and new hardware.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><span class="logo" aria-hidden="true">▣</span><h1>Can My PC <em>Run It</em></h1></div>
+    <div class="fresh" id="fresh" role="status">Loading database…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-labelledby="specs-h">
+    <div class="panel-head">
+      <h2 id="specs-h">Your PC</h2>
+      <button class="btn ghost" id="detect" type="button" title="Reads your graphics card name from the browser and your RAM/core count (approximate)">Detect my PC</button>
+    </div>
+    <form class="specs" id="specs" autocomplete="off" onsubmit="return false">
+      <label>Graphics card
+        <input id="gpu" list="gpu-list" placeholder="e.g. RTX 4060" spellcheck="false">
+        <datalist id="gpu-list"></datalist>
+        <small id="gpu-note" class="note"></small>
+      </label>
+      <label>Processor
+        <input id="cpu" list="cpu-list" placeholder="e.g. Ryzen 5 5600" spellcheck="false">
+        <datalist id="cpu-list"></datalist>
+        <small id="cpu-note" class="note"></small>
+      </label>
+      <label>Memory (RAM)
+        <select id="ram">
+          <option value="4">4 GB</option><option value="8">8 GB</option><option value="12">12 GB</option>
+          <option value="16" selected>16 GB</option><option value="24">24 GB</option><option value="32">32 GB</option>
+          <option value="48">48 GB</option><option value="64">64 GB or more</option>
+        </select>
+      </label>
+      <label>Target resolution
+        <select id="res"><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select>
+      </label>
+    </form>
+    <p class="detect-msg" id="detect-msg" hidden></p>
+  </section>
+
+  <section class="summary" id="summary" aria-live="polite"></section>
+
+  <section class="toolbar" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search games…" aria-label="Search games">
+    <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
+    <select id="sort" aria-label="Sort">
+      <option value="fit">Sort: best fit</option>
+      <option value="demanding">Most demanding I can run</option>
+      <option value="new">Newest first</option>
+      <option value="name">Name A–Z</option>
+    </select>
+    <div class="chips" id="chips" role="group" aria-label="Verdict filter"></div>
+  </section>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No games match those filters.</p>
+
+  <footer class="foot">
+    <p>Scores are approximate relative-performance indexes, not benchmarks of your exact system. Verdicts compare your parts to each game's published minimum/recommended specs, scaled for resolution. Game data comes from Steam store listings; hardware data is community-maintained. Not affiliated with Valve, NVIDIA, AMD or Intel.</p>
+    <p id="newlist"></p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

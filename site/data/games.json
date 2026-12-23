@@ -1,0 +1,1729 @@
+[
+ {
+  "id": "s1091500",
+  "appid": 1091500,
+  "name": "Cyberpunk 2077",
+  "year": 2020,
+  "genres": [
+   "RPG",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-6700k",
+    "ram": 12,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060-super",
+    "cpu": "i7-12700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 70,
+  "source": "seed"
+ },
+ {
+  "id": "s1245620",
+  "appid": 1245620,
+  "name": "Elden Ring",
+  "year": 2022,
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 12,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 60,
+  "source": "seed"
+ },
+ {
+  "id": "s1086940",
+  "appid": 1086940,
+  "name": "Baldur's Gate 3",
+  "year": 2023,
+  "genres": [
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-970",
+    "cpu": "i5-4690k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060-super",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3080"
+   }
+  },
+  "storage": 150,
+  "source": "seed"
+ },
+ {
+  "id": "s1174180",
+  "appid": 1174180,
+  "name": "Red Dead Redemption 2",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-770",
+    "cpu": "i5-2500k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-4770k",
+    "ram": 12,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3080"
+   }
+  },
+  "storage": 150,
+  "source": "seed"
+ },
+ {
+  "id": "s271590",
+  "appid": 271590,
+  "name": "Grand Theft Auto V",
+  "year": 2015,
+  "genres": [
+   "Action",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-760",
+    "cpu": "i5-3570k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-970",
+    "cpu": "i5-3570k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 90,
+  "source": "seed"
+ },
+ {
+  "id": "s292030",
+  "appid": 292030,
+  "name": "The Witcher 3: Wild Hunt",
+  "year": 2015,
+  "genres": [
+   "RPG",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-770",
+    "cpu": "i5-2500k",
+    "ram": 6,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-3770k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3060-ti"
+   }
+  },
+  "storage": 50,
+  "source": "seed"
+ },
+ {
+  "id": "s730",
+  "appid": 730,
+  "name": "Counter-Strike 2",
+  "year": 2023,
+  "genres": [
+   "Shooter",
+   "Esports"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-4690k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1660-super",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3060"
+   }
+  },
+  "storage": 85,
+  "source": "seed"
+ },
+ {
+  "id": "s1172470",
+  "appid": 1172470,
+  "name": "Apex Legends",
+  "year": 2020,
+  "genres": [
+   "Shooter",
+   "Battle Royale"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-970",
+    "cpu": "i5-3570k",
+    "ram": 6,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i5-8400",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 56,
+  "source": "seed"
+ },
+ {
+  "id": "s413150",
+  "appid": 413150,
+  "name": "Stardew Valley",
+  "year": 2016,
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 2,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1050"
+   }
+  },
+  "storage": 1,
+  "source": "seed"
+ },
+ {
+  "id": "s1145360",
+  "appid": 1145360,
+  "name": "Hades",
+  "year": 2020,
+  "genres": [
+   "Indie",
+   "Roguelike"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-960",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1050-ti"
+   }
+  },
+  "storage": 15,
+  "source": "seed"
+ },
+ {
+  "id": "s1145350",
+  "appid": 1145350,
+  "name": "Hades II",
+  "year": 2025,
+  "genres": [
+   "Indie",
+   "Roguelike"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-iris-xe",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-6500",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 10,
+  "source": "seed"
+ },
+ {
+  "id": "s367520",
+  "appid": 367520,
+  "name": "Hollow Knight",
+  "year": 2017,
+  "genres": [
+   "Indie",
+   "Metroidvania"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-750-ti"
+   }
+  },
+  "storage": 9,
+  "source": "seed"
+ },
+ {
+  "id": "s1030300",
+  "appid": 1030300,
+  "name": "Hollow Knight: Silksong",
+  "year": 2025,
+  "genres": [
+   "Indie",
+   "Metroidvania"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-750-ti",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1050"
+   }
+  },
+  "storage": 6,
+  "source": "seed"
+ },
+ {
+  "id": "s1716740",
+  "appid": 1716740,
+  "name": "Starfield",
+  "year": 2023,
+  "genres": [
+   "RPG",
+   "Space"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1070-ti",
+    "cpu": "ryzen-5-2600x",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2080",
+    "cpu": "ryzen-5-3600x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 125,
+  "source": "seed"
+ },
+ {
+  "id": "s990080",
+  "appid": 990080,
+  "name": "Hogwarts Legacy",
+  "year": 2023,
+  "genres": [
+   "RPG",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-6600k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2080",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4070-ti"
+   }
+  },
+  "storage": 85,
+  "source": "seed"
+ },
+ {
+  "id": "s2358720",
+  "appid": 2358720,
+  "name": "Black Myth: Wukong",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060",
+    "cpu": "i7-9700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 130,
+  "source": "seed"
+ },
+ {
+  "id": "s2246340",
+  "appid": 2246340,
+  "name": "Monster Hunter Wilds",
+  "year": 2025,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1660-super",
+    "cpu": "i5-10400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-4060",
+    "cpu": "i5-11600k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 75,
+  "source": "seed"
+ },
+ {
+  "id": "s553850",
+  "appid": 553850,
+  "name": "Helldivers 2",
+  "year": 2024,
+  "genres": [
+   "Shooter",
+   "Co-op"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i7-4790k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060",
+    "cpu": "ryzen-7-3700x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 100,
+  "source": "seed"
+ },
+ {
+  "id": "s1623730",
+  "appid": 1623730,
+  "name": "Palworld",
+  "year": 2024,
+  "genres": [
+   "Survival",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-3570k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1660-ti",
+    "cpu": "i9-9900k",
+    "ram": 32,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 40,
+  "source": "seed"
+ },
+ {
+  "id": "s1966720",
+  "appid": 1966720,
+  "name": "Lethal Company",
+  "year": 2023,
+  "genres": [
+   "Indie",
+   "Co-op"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-6500",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 1,
+  "source": "seed"
+ },
+ {
+  "id": "s570",
+  "appid": 570,
+  "name": "Dota 2",
+  "year": 2013,
+  "genres": [
+   "MOBA",
+   "Esports"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-960",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1050-ti"
+   }
+  },
+  "storage": 60,
+  "source": "seed"
+ },
+ {
+  "id": "s252950",
+  "appid": 252950,
+  "name": "Rocket League",
+  "year": 2015,
+  "genres": [
+   "Sports",
+   "Esports"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-760",
+    "cpu": "i5-3570k",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 20,
+  "source": "seed"
+ },
+ {
+  "id": "s252490",
+  "appid": 252490,
+  "name": "Rust",
+  "year": 2018,
+  "genres": [
+   "Survival",
+   "Multiplayer"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i7-4790k",
+    "ram": 10,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 25,
+  "source": "seed"
+ },
+ {
+  "id": "s1551360",
+  "appid": 1551360,
+  "name": "Forza Horizon 5",
+  "year": 2021,
+  "genres": [
+   "Racing"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-970",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 110,
+  "source": "seed"
+ },
+ {
+  "id": "s782330",
+  "appid": 782330,
+  "name": "DOOM Eternal",
+  "year": 2020,
+  "genres": [
+   "Shooter"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-3570k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1080",
+    "cpu": "i7-6700k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 80,
+  "source": "seed"
+ },
+ {
+  "id": "s3017860",
+  "appid": 3017860,
+  "name": "DOOM: The Dark Ages",
+  "year": 2025,
+  "genres": [
+   "Shooter"
+  ],
+  "req": {
+   "min": {
+    "gpu": "rtx-2060",
+    "cpu": "i7-10700k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-3070",
+    "cpu": "ryzen-7-5700x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 100,
+  "source": "seed"
+ },
+ {
+  "id": "s2183900",
+  "appid": 2183900,
+  "name": "Warhammer 40,000: Space Marine 2",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Shooter"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-3060",
+    "cpu": "i7-9700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4070-ti"
+   }
+  },
+  "storage": 75,
+  "source": "seed"
+ },
+ {
+  "id": "s427520",
+  "appid": 427520,
+  "name": "Factorio",
+  "year": 2020,
+  "genres": [
+   "Strategy",
+   "Simulation"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-750-ti",
+    "cpu": "i7-6700k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1050"
+   }
+  },
+  "storage": 5,
+  "source": "seed"
+ },
+ {
+  "id": "s526870",
+  "appid": 526870,
+  "name": "Satisfactory",
+  "year": 2024,
+  "genres": [
+   "Simulation",
+   "Co-op"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-6500",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 20,
+  "source": "seed"
+ },
+ {
+  "id": "s289070",
+  "appid": 289070,
+  "name": "Sid Meier's Civilization VI",
+  "year": 2016,
+  "genres": [
+   "Strategy"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-770",
+    "cpu": "i3-6100",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "i5-6600k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 12,
+  "source": "seed"
+ },
+ {
+  "id": "s2050650",
+  "appid": 2050650,
+  "name": "Resident Evil 4",
+  "year": 2023,
+  "genres": [
+   "Horror",
+   "Action"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "ryzen-5-1500x",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 60,
+  "source": "seed"
+ },
+ {
+  "id": "s1771300",
+  "appid": 1771300,
+  "name": "Kingdom Come: Deliverance II",
+  "year": 2025,
+  "genres": [
+   "RPG",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060-super",
+    "cpu": "i5-12400",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4070"
+   }
+  },
+  "storage": 100,
+  "source": "seed"
+ },
+ {
+  "id": "s2677660",
+  "appid": 2677660,
+  "name": "Indiana Jones and the Great Circle",
+  "year": 2024,
+  "genres": [
+   "Adventure",
+   "Action"
+  ],
+  "req": {
+   "min": {
+    "gpu": "rtx-2060",
+    "cpu": "i7-10700k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-3070",
+    "cpu": "ryzen-7-5800x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 130,
+  "source": "seed"
+ },
+ {
+  "id": "s1643320",
+  "appid": 1643320,
+  "name": "S.T.A.L.K.E.R. 2",
+  "year": 2024,
+  "genres": [
+   "Shooter",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-7700k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2070-super",
+    "cpu": "ryzen-5-5600x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 160,
+  "source": "seed"
+ },
+ {
+  "id": "s2767030",
+  "appid": 2767030,
+  "name": "Marvel Rivals",
+  "year": 2024,
+  "genres": [
+   "Shooter",
+   "Hero"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060",
+    "cpu": "i7-9700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 70,
+  "source": "seed"
+ },
+ {
+  "id": "s2694490",
+  "appid": 2694490,
+  "name": "Path of Exile 2",
+  "year": 2024,
+  "genres": [
+   "ARPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-6600k",
+    "ram": 12,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 100,
+  "source": "seed"
+ },
+ {
+  "id": "s2807960",
+  "appid": 2807960,
+  "name": "Battlefield 6",
+  "year": 2025,
+  "genres": [
+   "Shooter"
+  ],
+  "req": {
+   "min": {
+    "gpu": "rtx-2060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-3060-ti",
+    "cpu": "ryzen-7-3700x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4070-ti"
+   }
+  },
+  "storage": 55,
+  "source": "seed"
+ },
+ {
+  "id": "s1903340",
+  "appid": 1903340,
+  "name": "Clair Obscur: Expedition 33",
+  "year": 2025,
+  "genres": [
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060-super",
+    "cpu": "i7-9700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4070"
+   }
+  },
+  "storage": 55,
+  "source": "seed"
+ },
+ {
+  "id": "s3159330",
+  "appid": 3159330,
+  "name": "Assassin's Creed Shadows",
+  "year": 2025,
+  "genres": [
+   "Action",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-3060-ti",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-4080"
+   }
+  },
+  "storage": 115,
+  "source": "seed"
+ },
+ {
+  "id": "s2357570",
+  "appid": 2357570,
+  "name": "Overwatch 2",
+  "year": 2023,
+  "genres": [
+   "Shooter",
+   "Hero"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050",
+    "cpu": "i5-6600k",
+    "ram": 6,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1660",
+    "cpu": "i7-8700k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3060"
+   }
+  },
+  "storage": 50,
+  "source": "seed"
+ },
+ {
+  "id": "s359550",
+  "appid": 359550,
+  "name": "Rainbow Six Siege",
+  "year": 2015,
+  "genres": [
+   "Shooter",
+   "Esports"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "i7-6700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 90,
+  "source": "seed"
+ },
+ {
+  "id": "s578080",
+  "appid": 578080,
+  "name": "PUBG: Battlegrounds",
+  "year": 2017,
+  "genres": [
+   "Shooter",
+   "Battle Royale"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-4460",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-6600k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 40,
+  "source": "seed"
+ },
+ {
+  "id": "s105600",
+  "appid": 105600,
+  "name": "Terraria",
+  "year": 2011,
+  "genres": [
+   "Indie",
+   "Sandbox"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 2,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-750-ti"
+   }
+  },
+  "storage": 1,
+  "source": "seed"
+ },
+ {
+  "id": "s489830",
+  "appid": 489830,
+  "name": "Skyrim Special Edition",
+  "year": 2016,
+  "genres": [
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-780",
+    "cpu": "i5-2500k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-3770k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 12,
+  "source": "seed"
+ },
+ {
+  "id": "s377160",
+  "appid": 377160,
+  "name": "Fallout 4",
+  "year": 2015,
+  "genres": [
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-780",
+    "cpu": "i5-2500k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-4790k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 30,
+  "source": "seed"
+ },
+ {
+  "id": "s264710",
+  "appid": 264710,
+  "name": "Subnautica",
+  "year": 2018,
+  "genres": [
+   "Survival",
+   "Adventure"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-770",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-4770k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 20,
+  "source": "seed"
+ },
+ {
+  "id": "s814380",
+  "appid": 814380,
+  "name": "Sekiro: Shadows Die Twice",
+  "year": 2019,
+  "genres": [
+   "Action"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-970",
+    "cpu": "i3-6100",
+    "ram": 4,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-7700k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 25,
+  "source": "seed"
+ },
+ {
+  "id": "s374320",
+  "appid": 374320,
+  "name": "Dark Souls III",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-750-ti",
+    "cpu": "i3-6100",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-970",
+    "cpu": "i7-4790k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-1660"
+   }
+  },
+  "storage": 25,
+  "source": "seed"
+ },
+ {
+  "id": "s870780",
+  "appid": 870780,
+  "name": "Control",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-780",
+    "cpu": "i5-4690k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1660",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 42,
+  "source": "seed"
+ },
+ {
+  "id": "s1190460",
+  "appid": 1190460,
+  "name": "Death Stranding",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050",
+    "cpu": "i5-3570k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-3770k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 80,
+  "source": "seed"
+ },
+ {
+  "id": "s1151640",
+  "appid": 1151640,
+  "name": "Horizon Zero Dawn",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-780",
+    "cpu": "i5-2500k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "ryzen-5-1500x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 100,
+  "source": "seed"
+ },
+ {
+  "id": "s1817070",
+  "appid": 1817070,
+  "name": "Marvel's Spider-Man Remastered",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Open World"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i3-6100",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 75,
+  "source": "seed"
+ },
+ {
+  "id": "s1593500",
+  "appid": 1593500,
+  "name": "God of War",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-6600k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-6600k",
+    "ram": 8,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 70,
+  "source": "seed"
+ },
+ {
+  "id": "s1693980",
+  "appid": 1693980,
+  "name": "Dead Space",
+  "year": 2023,
+  "genres": [
+   "Horror"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8600k",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2070",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3080"
+   }
+  },
+  "storage": 50,
+  "source": "seed"
+ },
+ {
+  "id": "s1627720",
+  "appid": 1627720,
+  "name": "Lies of P",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1650",
+    "cpu": "i5-7500",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1660",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3060"
+   }
+  },
+  "storage": 50,
+  "source": "seed"
+ },
+ {
+  "id": "s1282100",
+  "appid": 1282100,
+  "name": "Remnant II",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Co-op"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1650",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2070",
+    "cpu": "ryzen-5-5600x",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3080"
+   }
+  },
+  "storage": 130,
+  "source": "seed"
+ },
+ {
+  "id": "s1326470",
+  "appid": 1326470,
+  "name": "Sons of the Forest",
+  "year": 2023,
+  "genres": [
+   "Survival",
+   "Horror"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1060",
+    "cpu": "i5-8400",
+    "ram": 12,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "rtx-2060",
+    "cpu": "i7-9700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-3070"
+   }
+  },
+  "storage": 20,
+  "source": "seed"
+ },
+ {
+  "id": "s1196590",
+  "appid": 1196590,
+  "name": "Resident Evil Village",
+  "year": 2021,
+  "genres": [
+   "Horror"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-1050-ti",
+    "cpu": "ryzen-3-1300x",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1070",
+    "cpu": "ryzen-5-3600",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 28,
+  "source": "seed"
+ },
+ {
+  "id": "s261550",
+  "appid": 261550,
+  "name": "Mount & Blade II: Bannerlord",
+  "year": 2022,
+  "genres": [
+   "Strategy",
+   "RPG"
+  ],
+  "req": {
+   "min": {
+    "gpu": "gtx-960",
+    "cpu": "i5-6600k",
+    "ram": 8,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "gtx-1060",
+    "cpu": "i7-8700k",
+    "ram": 16,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "rtx-2070"
+   }
+  },
+  "storage": 60,
+  "source": "seed"
+ },
+ {
+  "id": "s550",
+  "appid": 550,
+  "name": "Left 4 Dead 2",
+  "year": 2009,
+  "genres": [
+   "Shooter",
+   "Co-op"
+  ],
+  "req": {
+   "min": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-2500k",
+    "ram": 2,
+    "vram": null
+   },
+   "rec": {
+    "gpu": "igpu-intel-uhd-630",
+    "cpu": "i5-4460",
+    "ram": 4,
+    "vram": null
+   },
+   "ultra": {
+    "gpu": "gtx-750-ti"
+   }
+  },
+  "storage": 13,
+  "source": "seed"
+ }
+]

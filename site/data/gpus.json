@@ -1,0 +1,890 @@
+[
+ {
+  "id": "rtx-5090",
+  "name": "GeForce RTX 5090",
+  "score": 46000,
+  "vram": 32,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5080",
+  "name": "GeForce RTX 5080",
+  "score": 36500,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5070-ti",
+  "name": "GeForce RTX 5070 Ti",
+  "score": 33000,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5070",
+  "name": "GeForce RTX 5070",
+  "score": 28500,
+  "vram": 12,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5060-ti",
+  "name": "GeForce RTX 5060 Ti",
+  "score": 22800,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5060",
+  "name": "GeForce RTX 5060",
+  "score": 20000,
+  "vram": 8,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4090",
+  "name": "GeForce RTX 4090",
+  "score": 38800,
+  "vram": 24,
+  "year": 2022,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4080-super",
+  "name": "GeForce RTX 4080 SUPER",
+  "score": 34300,
+  "vram": 16,
+  "year": 2024,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4080",
+  "name": "GeForce RTX 4080",
+  "score": 34700,
+  "vram": 16,
+  "year": 2022,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4070-ti-super",
+  "name": "GeForce RTX 4070 Ti SUPER",
+  "score": 31500,
+  "vram": 16,
+  "year": 2024,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4070-ti",
+  "name": "GeForce RTX 4070 Ti",
+  "score": 29500,
+  "vram": 12,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4070-super",
+  "name": "GeForce RTX 4070 SUPER",
+  "score": 28300,
+  "vram": 12,
+  "year": 2024,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4070",
+  "name": "GeForce RTX 4070",
+  "score": 26900,
+  "vram": 12,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4060-ti",
+  "name": "GeForce RTX 4060 Ti",
+  "score": 22600,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4060",
+  "name": "GeForce RTX 4060",
+  "score": 19500,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3090-ti",
+  "name": "GeForce RTX 3090 Ti",
+  "score": 27000,
+  "vram": 24,
+  "year": 2022,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3090",
+  "name": "GeForce RTX 3090",
+  "score": 26200,
+  "vram": 24,
+  "year": 2020,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3080-ti",
+  "name": "GeForce RTX 3080 Ti",
+  "score": 26000,
+  "vram": 12,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3080",
+  "name": "GeForce RTX 3080",
+  "score": 25000,
+  "vram": 10,
+  "year": 2020,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3070-ti",
+  "name": "GeForce RTX 3070 Ti",
+  "score": 23300,
+  "vram": 8,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3070",
+  "name": "GeForce RTX 3070",
+  "score": 22000,
+  "vram": 8,
+  "year": 2020,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3060-ti",
+  "name": "GeForce RTX 3060 Ti",
+  "score": 20300,
+  "vram": 8,
+  "year": 2020,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3060",
+  "name": "GeForce RTX 3060",
+  "score": 17000,
+  "vram": 12,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3050",
+  "name": "GeForce RTX 3050",
+  "score": 12800,
+  "vram": 8,
+  "year": 2022,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2080-ti",
+  "name": "GeForce RTX 2080 Ti",
+  "score": 21500,
+  "vram": 11,
+  "year": 2018,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2080-super",
+  "name": "GeForce RTX 2080 SUPER",
+  "score": 18500,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2080",
+  "name": "GeForce RTX 2080",
+  "score": 17500,
+  "vram": 8,
+  "year": 2018,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2070-super",
+  "name": "GeForce RTX 2070 SUPER",
+  "score": 16500,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2070",
+  "name": "GeForce RTX 2070",
+  "score": 15000,
+  "vram": 8,
+  "year": 2018,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2060-super",
+  "name": "GeForce RTX 2060 SUPER",
+  "score": 14000,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-2060",
+  "name": "GeForce RTX 2060",
+  "score": 12500,
+  "vram": 6,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1660-ti",
+  "name": "GeForce GTX 1660 Ti",
+  "score": 11700,
+  "vram": 6,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1660-super",
+  "name": "GeForce GTX 1660 SUPER",
+  "score": 11600,
+  "vram": 6,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1660",
+  "name": "GeForce GTX 1660",
+  "score": 10500,
+  "vram": 6,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1650",
+  "name": "GeForce GTX 1650",
+  "score": 7900,
+  "vram": 4,
+  "year": 2019,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1080-ti",
+  "name": "GeForce GTX 1080 Ti",
+  "score": 18600,
+  "vram": 11,
+  "year": 2017,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1080",
+  "name": "GeForce GTX 1080",
+  "score": 15000,
+  "vram": 8,
+  "year": 2016,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1070-ti",
+  "name": "GeForce GTX 1070 Ti",
+  "score": 13900,
+  "vram": 8,
+  "year": 2017,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1070",
+  "name": "GeForce GTX 1070",
+  "score": 12500,
+  "vram": 8,
+  "year": 2016,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1060",
+  "name": "GeForce GTX 1060 6GB",
+  "score": 9900,
+  "vram": 6,
+  "year": 2016,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1050-ti",
+  "name": "GeForce GTX 1050 Ti",
+  "score": 6300,
+  "vram": 4,
+  "year": 2016,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-1050",
+  "name": "GeForce GTX 1050",
+  "score": 5000,
+  "vram": 2,
+  "year": 2016,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-980-ti",
+  "name": "GeForce GTX 980 Ti",
+  "score": 11500,
+  "vram": 6,
+  "year": 2015,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-980",
+  "name": "GeForce GTX 980",
+  "score": 9500,
+  "vram": 4,
+  "year": 2014,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-970",
+  "name": "GeForce GTX 970",
+  "score": 8800,
+  "vram": 4,
+  "year": 2014,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-960",
+  "name": "GeForce GTX 960",
+  "score": 5400,
+  "vram": 2,
+  "year": 2015,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-780",
+  "name": "GeForce GTX 780",
+  "score": 6500,
+  "vram": 3,
+  "year": 2013,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-770",
+  "name": "GeForce GTX 770",
+  "score": 5000,
+  "vram": 2,
+  "year": 2013,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-760",
+  "name": "GeForce GTX 760",
+  "score": 4300,
+  "vram": 2,
+  "year": 2013,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gtx-750-ti",
+  "name": "GeForce GTX 750 Ti",
+  "score": 3800,
+  "vram": 2,
+  "year": 2014,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "gt-1030",
+  "name": "GeForce GT 1030",
+  "score": 2300,
+  "vram": 2,
+  "year": 2017,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rx-9070-xt",
+  "name": "Radeon RX 9070 XT",
+  "score": 32500,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-9070",
+  "name": "Radeon RX 9070",
+  "score": 28500,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-9060-xt",
+  "name": "Radeon RX 9060 XT",
+  "score": 22000,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7900-xtx",
+  "name": "Radeon RX 7900 XTX",
+  "score": 31000,
+  "vram": 24,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7900-xt",
+  "name": "Radeon RX 7900 XT",
+  "score": 28500,
+  "vram": 20,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7900-gre",
+  "name": "Radeon RX 7900 GRE",
+  "score": 25500,
+  "vram": 16,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7800-xt",
+  "name": "Radeon RX 7800 XT",
+  "score": 25000,
+  "vram": 16,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7700-xt",
+  "name": "Radeon RX 7700 XT",
+  "score": 22500,
+  "vram": 12,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7600-xt",
+  "name": "Radeon RX 7600 XT",
+  "score": 17500,
+  "vram": 16,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-7600",
+  "name": "Radeon RX 7600",
+  "score": 16500,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6950-xt",
+  "name": "Radeon RX 6950 XT",
+  "score": 24500,
+  "vram": 16,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6900-xt",
+  "name": "Radeon RX 6900 XT",
+  "score": 23700,
+  "vram": 16,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6800-xt",
+  "name": "Radeon RX 6800 XT",
+  "score": 23000,
+  "vram": 16,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6800",
+  "name": "Radeon RX 6800",
+  "score": 21000,
+  "vram": 16,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6750-xt",
+  "name": "Radeon RX 6750 XT",
+  "score": 19000,
+  "vram": 12,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6700-xt",
+  "name": "Radeon RX 6700 XT",
+  "score": 17600,
+  "vram": 12,
+  "year": 2021,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6650-xt",
+  "name": "Radeon RX 6650 XT",
+  "score": 15000,
+  "vram": 8,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6600-xt",
+  "name": "Radeon RX 6600 XT",
+  "score": 14400,
+  "vram": 8,
+  "year": 2021,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6600",
+  "name": "Radeon RX 6600",
+  "score": 12800,
+  "vram": 8,
+  "year": 2021,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-6500-xt",
+  "name": "Radeon RX 6500 XT",
+  "score": 7000,
+  "vram": 4,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-5700-xt",
+  "name": "Radeon RX 5700 XT",
+  "score": 13500,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-5700",
+  "name": "Radeon RX 5700",
+  "score": 12500,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-5600-xt",
+  "name": "Radeon RX 5600 XT",
+  "score": 11300,
+  "vram": 6,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-5500-xt",
+  "name": "Radeon RX 5500 XT",
+  "score": 7600,
+  "vram": 8,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-vega-64",
+  "name": "Radeon RX Vega 64",
+  "score": 12500,
+  "vram": 8,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-vega-56",
+  "name": "Radeon RX Vega 56",
+  "score": 11500,
+  "vram": 8,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-590",
+  "name": "Radeon RX 590",
+  "score": 8800,
+  "vram": 8,
+  "year": 2018,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-580",
+  "name": "Radeon RX 580",
+  "score": 8500,
+  "vram": 8,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-570",
+  "name": "Radeon RX 570",
+  "score": 7300,
+  "vram": 4,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-480",
+  "name": "Radeon RX 480",
+  "score": 8000,
+  "vram": 8,
+  "year": 2016,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-470",
+  "name": "Radeon RX 470",
+  "score": 6800,
+  "vram": 4,
+  "year": 2016,
+  "vendor": "AMD"
+ },
+ {
+  "id": "rx-460",
+  "name": "Radeon RX 460",
+  "score": 3500,
+  "vram": 4,
+  "year": 2016,
+  "vendor": "AMD"
+ },
+ {
+  "id": "r9-390",
+  "name": "Radeon R9 390",
+  "score": 7500,
+  "vram": 8,
+  "year": 2015,
+  "vendor": "AMD"
+ },
+ {
+  "id": "r9-290",
+  "name": "Radeon R9 290",
+  "score": 6600,
+  "vram": 4,
+  "year": 2013,
+  "vendor": "AMD"
+ },
+ {
+  "id": "r7-370",
+  "name": "Radeon R7 370",
+  "score": 3500,
+  "vram": 2,
+  "year": 2015,
+  "vendor": "AMD"
+ },
+ {
+  "id": "arc-b580",
+  "name": "Intel Arc B580",
+  "score": 18500,
+  "vram": 12,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "arc-b570",
+  "name": "Intel Arc B570",
+  "score": 16500,
+  "vram": 10,
+  "year": 2025,
+  "vendor": "Intel"
+ },
+ {
+  "id": "arc-a770",
+  "name": "Intel Arc A770",
+  "score": 16000,
+  "vram": 16,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "arc-a750",
+  "name": "Intel Arc A750",
+  "score": 14500,
+  "vram": 8,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "arc-a580",
+  "name": "Intel Arc A580",
+  "score": 12500,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "arc-a380",
+  "name": "Intel Arc A380",
+  "score": 5000,
+  "vram": 6,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "igpu-radeon-890m",
+  "name": "Radeon 890M (iGPU)",
+  "score": 5200,
+  "vram": 2,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "igpu-radeon-780m",
+  "name": "Radeon 780M (iGPU)",
+  "score": 3800,
+  "vram": 2,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "igpu-vega-8",
+  "name": "Radeon Vega 8 (iGPU)",
+  "score": 1700,
+  "vram": 2,
+  "year": 2018,
+  "vendor": "AMD"
+ },
+ {
+  "id": "igpu-intel-iris-xe",
+  "name": "Intel Iris Xe (iGPU)",
+  "score": 2200,
+  "vram": 2,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "igpu-intel-uhd-630",
+  "name": "Intel UHD 630 (iGPU)",
+  "score": 1000,
+  "vram": 1,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "rtx-5090-laptop",
+  "name": "RTX 5090 Laptop",
+  "score": 33000,
+  "vram": 24,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5080-laptop",
+  "name": "RTX 5080 Laptop",
+  "score": 27500,
+  "vram": 16,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5070-ti-laptop",
+  "name": "RTX 5070 Ti Laptop",
+  "score": 23500,
+  "vram": 12,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5070-laptop",
+  "name": "RTX 5070 Laptop",
+  "score": 20000,
+  "vram": 8,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-5060-laptop",
+  "name": "RTX 5060 Laptop",
+  "score": 17500,
+  "vram": 8,
+  "year": 2025,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4090-laptop",
+  "name": "RTX 4090 Laptop",
+  "score": 29500,
+  "vram": 16,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4080-laptop",
+  "name": "RTX 4080 Laptop",
+  "score": 25500,
+  "vram": 12,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4070-laptop",
+  "name": "RTX 4070 Laptop",
+  "score": 20500,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4060-laptop",
+  "name": "RTX 4060 Laptop",
+  "score": 17500,
+  "vram": 8,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-4050-laptop",
+  "name": "RTX 4050 Laptop",
+  "score": 14500,
+  "vram": 6,
+  "year": 2023,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3080-ti-laptop",
+  "name": "RTX 3080 Ti Laptop",
+  "score": 21500,
+  "vram": 16,
+  "year": 2022,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3070-laptop",
+  "name": "RTX 3070 Laptop",
+  "score": 17500,
+  "vram": 8,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3060-laptop",
+  "name": "RTX 3060 Laptop",
+  "score": 15500,
+  "vram": 6,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ },
+ {
+  "id": "rtx-3050-laptop",
+  "name": "RTX 3050 Laptop",
+  "score": 9500,
+  "vram": 4,
+  "year": 2021,
+  "vendor": "NVIDIA"
+ }
+]

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: gamecard-ai-api
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm run server
+    healthCheckPath: /api/health
+    envVars:
+      - key: FIREBASE_SERVICE_ACCOUNT
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+  - type: cron
+    name: gamecard-ai-sync
+    runtime: node
+    schedule: "0 6 * * *"
+    buildCommand: npm install
+    startCommand: npm run update
+    envVars:
+      - key: FIREBASE_SERVICE_ACCOUNT
+        sync: false

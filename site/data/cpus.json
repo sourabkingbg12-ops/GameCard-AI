@@ -1,0 +1,770 @@
+[
+ {
+  "id": "ultra-9-285k",
+  "name": "Core Ultra 9 285K",
+  "score": 62000,
+  "cores": 24,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "ultra-7-265k",
+  "name": "Core Ultra 7 265K",
+  "score": 56000,
+  "cores": 20,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "ultra-5-245k",
+  "name": "Core Ultra 5 245K",
+  "score": 42000,
+  "cores": 14,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-14900k",
+  "name": "Core i9-14900K",
+  "score": 60000,
+  "cores": 24,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-14700k",
+  "name": "Core i7-14700K",
+  "score": 54000,
+  "cores": 20,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-14600k",
+  "name": "Core i5-14600K",
+  "score": 42000,
+  "cores": 14,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-14400",
+  "name": "Core i5-14400",
+  "score": 27000,
+  "cores": 10,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-14100",
+  "name": "Core i3-14100",
+  "score": 17000,
+  "cores": 4,
+  "year": 2024,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-13900k",
+  "name": "Core i9-13900K",
+  "score": 59000,
+  "cores": 24,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-13700k",
+  "name": "Core i7-13700K",
+  "score": 47000,
+  "cores": 16,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-13600k",
+  "name": "Core i5-13600K",
+  "score": 40000,
+  "cores": 14,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-13400",
+  "name": "Core i5-13400",
+  "score": 26000,
+  "cores": 10,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-13100",
+  "name": "Core i3-13100",
+  "score": 16500,
+  "cores": 4,
+  "year": 2023,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-12900k",
+  "name": "Core i9-12900K",
+  "score": 43000,
+  "cores": 16,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-12700k",
+  "name": "Core i7-12700K",
+  "score": 35000,
+  "cores": 12,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-12600k",
+  "name": "Core i5-12600K",
+  "score": 29000,
+  "cores": 10,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-12400",
+  "name": "Core i5-12400",
+  "score": 21500,
+  "cores": 6,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-12100",
+  "name": "Core i3-12100",
+  "score": 14500,
+  "cores": 4,
+  "year": 2022,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-11900k",
+  "name": "Core i9-11900K",
+  "score": 22500,
+  "cores": 8,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-11700k",
+  "name": "Core i7-11700K",
+  "score": 21500,
+  "cores": 8,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-11600k",
+  "name": "Core i5-11600K",
+  "score": 19500,
+  "cores": 6,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-11400",
+  "name": "Core i5-11400",
+  "score": 17500,
+  "cores": 6,
+  "year": 2021,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-10900k",
+  "name": "Core i9-10900K",
+  "score": 24500,
+  "cores": 10,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-10700k",
+  "name": "Core i7-10700K",
+  "score": 18500,
+  "cores": 8,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-10600k",
+  "name": "Core i5-10600K",
+  "score": 15500,
+  "cores": 6,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-10400",
+  "name": "Core i5-10400",
+  "score": 12800,
+  "cores": 6,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-10100",
+  "name": "Core i3-10100",
+  "score": 8800,
+  "cores": 4,
+  "year": 2020,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i9-9900k",
+  "name": "Core i9-9900K",
+  "score": 17500,
+  "cores": 8,
+  "year": 2018,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-9700k",
+  "name": "Core i7-9700K",
+  "score": 14000,
+  "cores": 8,
+  "year": 2018,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-9600k",
+  "name": "Core i5-9600K",
+  "score": 10200,
+  "cores": 6,
+  "year": 2018,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-9400",
+  "name": "Core i5-9400",
+  "score": 9500,
+  "cores": 6,
+  "year": 2019,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-9100",
+  "name": "Core i3-9100",
+  "score": 6500,
+  "cores": 4,
+  "year": 2019,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-8700k",
+  "name": "Core i7-8700K",
+  "score": 14000,
+  "cores": 6,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-8600k",
+  "name": "Core i5-8600K",
+  "score": 10500,
+  "cores": 6,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-8400",
+  "name": "Core i5-8400",
+  "score": 10000,
+  "cores": 6,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-8100",
+  "name": "Core i3-8100",
+  "score": 6000,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-7700k",
+  "name": "Core i7-7700K",
+  "score": 9800,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-7600k",
+  "name": "Core i5-7600K",
+  "score": 7500,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-7500",
+  "name": "Core i5-7500",
+  "score": 6700,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-7100",
+  "name": "Core i3-7100",
+  "score": 4300,
+  "cores": 2,
+  "year": 2017,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-6700k",
+  "name": "Core i7-6700K",
+  "score": 8900,
+  "cores": 4,
+  "year": 2015,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-6600k",
+  "name": "Core i5-6600K",
+  "score": 6800,
+  "cores": 4,
+  "year": 2015,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-6500",
+  "name": "Core i5-6500",
+  "score": 6000,
+  "cores": 4,
+  "year": 2015,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i3-6100",
+  "name": "Core i3-6100",
+  "score": 4400,
+  "cores": 2,
+  "year": 2015,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-4790k",
+  "name": "Core i7-4790K",
+  "score": 9000,
+  "cores": 4,
+  "year": 2014,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-4770k",
+  "name": "Core i7-4770K",
+  "score": 8500,
+  "cores": 4,
+  "year": 2013,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-4690k",
+  "name": "Core i5-4690K",
+  "score": 6500,
+  "cores": 4,
+  "year": 2014,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-4670k",
+  "name": "Core i5-4670K",
+  "score": 6300,
+  "cores": 4,
+  "year": 2013,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-4460",
+  "name": "Core i5-4460",
+  "score": 5200,
+  "cores": 4,
+  "year": 2014,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-3770k",
+  "name": "Core i7-3770K",
+  "score": 6900,
+  "cores": 4,
+  "year": 2012,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-3570k",
+  "name": "Core i5-3570K",
+  "score": 5500,
+  "cores": 4,
+  "year": 2012,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i7-2600k",
+  "name": "Core i7-2600K",
+  "score": 5500,
+  "cores": 4,
+  "year": 2011,
+  "vendor": "Intel"
+ },
+ {
+  "id": "i5-2500k",
+  "name": "Core i5-2500K",
+  "score": 4200,
+  "cores": 4,
+  "year": 2011,
+  "vendor": "Intel"
+ },
+ {
+  "id": "ryzen-9-9950x3d",
+  "name": "Ryzen 9 9950X3D",
+  "score": 58000,
+  "cores": 16,
+  "year": 2025,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-9950x",
+  "name": "Ryzen 9 9950X",
+  "score": 60000,
+  "cores": 16,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-9900x",
+  "name": "Ryzen 9 9900X",
+  "score": 52000,
+  "cores": 12,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-9800x3d",
+  "name": "Ryzen 7 9800X3D",
+  "score": 46000,
+  "cores": 8,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-9700x",
+  "name": "Ryzen 7 9700X",
+  "score": 35000,
+  "cores": 8,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-9600x",
+  "name": "Ryzen 5 9600X",
+  "score": 29500,
+  "cores": 6,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-7950x3d",
+  "name": "Ryzen 9 7950X3D",
+  "score": 48000,
+  "cores": 16,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-7950x",
+  "name": "Ryzen 9 7950X",
+  "score": 56000,
+  "cores": 16,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-7900x",
+  "name": "Ryzen 9 7900X",
+  "score": 50000,
+  "cores": 12,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-7800x3d",
+  "name": "Ryzen 7 7800X3D",
+  "score": 41000,
+  "cores": 8,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-7700x",
+  "name": "Ryzen 7 7700X",
+  "score": 31500,
+  "cores": 8,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-7700",
+  "name": "Ryzen 7 7700",
+  "score": 31000,
+  "cores": 8,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-7600x",
+  "name": "Ryzen 5 7600X",
+  "score": 28500,
+  "cores": 6,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-7600",
+  "name": "Ryzen 5 7600",
+  "score": 27500,
+  "cores": 6,
+  "year": 2023,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-5950x",
+  "name": "Ryzen 9 5950X",
+  "score": 40000,
+  "cores": 16,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-5900x",
+  "name": "Ryzen 9 5900X",
+  "score": 34500,
+  "cores": 12,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-5800x3d",
+  "name": "Ryzen 7 5800X3D",
+  "score": 32500,
+  "cores": 8,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-5800x",
+  "name": "Ryzen 7 5800X",
+  "score": 24500,
+  "cores": 8,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-5700x",
+  "name": "Ryzen 7 5700X",
+  "score": 23500,
+  "cores": 8,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-5600x",
+  "name": "Ryzen 5 5600X",
+  "score": 22000,
+  "cores": 6,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-5600",
+  "name": "Ryzen 5 5600",
+  "score": 21500,
+  "cores": 6,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-5500",
+  "name": "Ryzen 5 5500",
+  "score": 18500,
+  "cores": 6,
+  "year": 2022,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-5600g",
+  "name": "Ryzen 5 5600G",
+  "score": 19800,
+  "cores": 6,
+  "year": 2021,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-8700g",
+  "name": "Ryzen 7 8700G",
+  "score": 29000,
+  "cores": 8,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-8600g",
+  "name": "Ryzen 5 8600G",
+  "score": 23000,
+  "cores": 6,
+  "year": 2024,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-3950x",
+  "name": "Ryzen 9 3950X",
+  "score": 36000,
+  "cores": 16,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-9-3900x",
+  "name": "Ryzen 9 3900X",
+  "score": 31500,
+  "cores": 12,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-3800x",
+  "name": "Ryzen 7 3800X",
+  "score": 23500,
+  "cores": 8,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-3700x",
+  "name": "Ryzen 7 3700X",
+  "score": 22500,
+  "cores": 8,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-3600x",
+  "name": "Ryzen 5 3600X",
+  "score": 18500,
+  "cores": 6,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-3600",
+  "name": "Ryzen 5 3600",
+  "score": 18000,
+  "cores": 6,
+  "year": 2019,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-3-3300x",
+  "name": "Ryzen 3 3300X",
+  "score": 12500,
+  "cores": 4,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-3-3100",
+  "name": "Ryzen 3 3100",
+  "score": 11000,
+  "cores": 4,
+  "year": 2020,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-2700x",
+  "name": "Ryzen 7 2700X",
+  "score": 17000,
+  "cores": 8,
+  "year": 2018,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-2600x",
+  "name": "Ryzen 5 2600X",
+  "score": 14500,
+  "cores": 6,
+  "year": 2018,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-2600",
+  "name": "Ryzen 5 2600",
+  "score": 14000,
+  "cores": 6,
+  "year": 2018,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-1800x",
+  "name": "Ryzen 7 1800X",
+  "score": 15000,
+  "cores": 8,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-7-1700",
+  "name": "Ryzen 7 1700",
+  "score": 14000,
+  "cores": 8,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-1600",
+  "name": "Ryzen 5 1600",
+  "score": 12000,
+  "cores": 6,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-5-1500x",
+  "name": "Ryzen 5 1500X",
+  "score": 9500,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "ryzen-3-1300x",
+  "name": "Ryzen 3 1300X",
+  "score": 6500,
+  "cores": 4,
+  "year": 2017,
+  "vendor": "AMD"
+ },
+ {
+  "id": "fx-8350",
+  "name": "AMD FX-8350",
+  "score": 6500,
+  "cores": 8,
+  "year": 2012,
+  "vendor": "AMD"
+ },
+ {
+  "id": "fx-6300",
+  "name": "AMD FX-6300",
+  "score": 5000,
+  "cores": 6,
+  "year": 2012,
+  "vendor": "AMD"
+ }
+]

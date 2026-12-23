@@ -1,0 +1,55 @@
+name: Refresh game catalog and deploy Firebase Hosting
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**', 'scripts/**', 'firebase.json', 'package.json', 'package-lock.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh-build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Refresh Steam games and requirements
+        run: node scripts/update.mjs
+        env:
+          MAX_NEW_GAMES: 100
+          MAX_REFRESH: 15
+          COMPONENT_FEED_URL: ${{ vars.COMPONENT_FEED_URL }}
+
+      - name: Commit catalog changes
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "chore(data): refresh Steam catalog"
+          git push
+
+      - name: Build the Firebase frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_GAMECARD_F0DC9 }}
+          projectId: gamecard-f0dc9
+          channelId: live
