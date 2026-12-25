@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['src/**', 'scripts/**', '.github/workflows/**', 'firebase.json', 'package.json', 'package-lock.json']
+    paths: ['scripts/**', 'site/data/**', 'firebase.json', 'package.json', 'package-lock.json']
 
 permissions:
   contents: write
